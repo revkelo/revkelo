@@ -21,15 +21,15 @@
   <text x="25" y="66" class="rotulo">ÚLTIMO AÑO</text>
   <g class="fila" style="animation-delay: 0ms">
     <text x="25" y="86" class="clave">Contribuciones</text>
-    <text x="375" y="86" class="cifra" text-anchor="end">586</text>
+    <text x="375" y="86" class="cifra" text-anchor="end">661</text>
   </g>
   <g class="fila" style="animation-delay: 60ms">
     <text x="25" y="112" class="clave">Commits</text>
-    <text x="375" y="112" class="cifra" text-anchor="end">552</text>
+    <text x="375" y="112" class="cifra" text-anchor="end">625</text>
   </g>
   <g class="fila" style="animation-delay: 120ms">
     <text x="25" y="138" class="clave">Pull requests</text>
-    <text x="375" y="138" class="cifra" text-anchor="end">20</text>
+    <text x="375" y="138" class="cifra" text-anchor="end">21</text>
   </g>
   <g class="fila" style="animation-delay: 180ms">
     <text x="25" y="164" class="clave">Issues</text>
@@ -38,11 +38,11 @@
   <text x="25" y="202" class="rotulo">EN TOTAL</text>
   <g class="fila" style="animation-delay: 240ms">
     <text x="25" y="222" class="clave">Repositorios propios</text>
-    <text x="375" y="222" class="cifra" text-anchor="end">35</text>
+    <text x="375" y="222" class="cifra" text-anchor="end">36</text>
   </g>
   <g class="fila" style="animation-delay: 300ms">
     <text x="25" y="248" class="clave">Pull requests fusionados</text>
-    <text x="375" y="248" class="cifra" text-anchor="end">94</text>
+    <text x="375" y="248" class="cifra" text-anchor="end">95</text>
   </g>
   <g class="fila" style="animation-delay: 360ms">
     <text x="25" y="274" class="clave">Estrellas recibidas</text>
